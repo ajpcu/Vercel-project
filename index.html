@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Mobile Website</title>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <!-- jQuery Mobile -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- PAGE 1 -->
+    <div data-role="page" id="home">
+
+        <div data-role="header">
+            <h1>Welcome</h1>
+        </div>
+
+        <div data-role="content">
+            <h2>Mobile Website using jQuery Mobile</h2>
+            <p>This is a simple demo of a mobile website.</p>
+
+            <a href="#about" class="ui-btn ui-corner-all ui-shadow ui-btn-b">
+                Go to About Page
+            </a>
+        </div>
+
+        <div data-role="footer">
+            <h4>© 2025 My Mobile Site</h4>
+        </div>
+
+    </div>
+
+    <!-- PAGE 2 -->
+    <div data-role="page" id="about">
+
+        <div data-role="header">
+            <h1>About</h1>
+        </div>
+
+        <div data-role="content">
+            <h2>About This Website</h2>
+            <p>Created using jQuery Mobile for a simple mobile UI.</p>
+
+            <a href="#home" class="ui-btn ui-corner-all ui-shadow ui-btn-a">
+                Back to Home
+            </a>
+        </div>
+
+        <div data-role="footer">
+            <h4>© 2025 My Mobile Site</h4>
+        </div>
+
+    </div>
+
+</body>
+</html>
